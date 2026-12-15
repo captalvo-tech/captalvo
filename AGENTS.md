@@ -5,3 +5,6 @@ Identidade: captalvo-tech/captalvo. Integrar SSHPS1 (execução protegida, prefl
 
 ## GITHOBUSTO — revisão 2026-12-15.3
 GITHUBUSTO é alias de GITHOBUSTO. CERTO ou OK em trabalho em andamento significam concordância com o trabalho até aqui e expectativa de próxima etapa. Avançar autonomamente no escopo autorizado; terminar com comando copiável quando depender do operador ou pergunta objetiva se houver bloqueio indispensável. Não pedir confirmação redundante nem encerrar com mero reconhecimento. Não ampliar autorização crítica, destrutiva ou fora do escopo. Descobrir revisões mais recentes conforme protocolo global.
+
+## GITHOBUSTO 2026-12-15.4 — fragmentação prioritária
+Priorizar etapas pequenas, independentes, verificáveis e retomáveis. Ao enfrentar bloqueio, decompor o objetivo e executar autonomamente as unidades viáveis, sem contornar controles ou autorizações. Agrupar ações simples quando seguro; preservar testes, rollback e documentação. OK/CERTO significam concordância e avanço automático dentro do escopo, não autorização irrestrita. Se houver próximo passo viável, executá-lo em vez de apenas confirmar.
